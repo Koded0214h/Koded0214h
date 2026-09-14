@@ -1,182 +1,184 @@
 <div align="center">
 
-![header](https://capsule-render.vercel.app/api?type=waving&color=0:0d0d0d,100:0a192f&height=210&section=header&text=Raufu%20Abdulrahman&fontSize=54&fontColor=ffffff&fontAlignY=36&desc=Köded%20%7C%20Software%20Engineer%20%7C%20Systems%20Builder%20%7C%20AI%20Engineer&descAlignY=56&descColor=8892b0&animation=fadeIn)
+```
+●  ●  ●   koded@kodedlabs: ~
+```
+
+<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=22&pause=1200&color=00FF9C&background=0D1117&center=true&vCenter=true&width=650&height=100&lines=Raufu+Abdulrahman+(Koded);Software+Engineer+%40+KodedLabs;SWE+Intern+%40+Cavista+Technology;Systems+%2F+AI+%2F+Backend+Builder" alt="typing-svg" />
 
 </div>
 
 <div align="center">
 
-### Software Engineer @ University of Lagos &nbsp;·&nbsp; Full-Stack & Systems Engineer &nbsp;·&nbsp; AI Builder
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Abdulrahman%20Raufu-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abdulrahman-raufu-07aa41335/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-koded.is--a.dev-000000?style=flat-square&logo=vercel&logoColor=white)](https://koded.is-a.dev)
-[![Email](https://img.shields.io/badge/Email-coder0214h%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:coder0214h@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-koded0214h-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/koded0214h/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-kodedlabs.com-0d0d0d?style=flat-square&logo=vercel&logoColor=white)](https://kodedlabs.com)
 [![GitHub](https://img.shields.io/badge/GitHub-Koded0214h-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Koded0214h)
+[![YouTube](https://img.shields.io/badge/YouTube-koded__the__coder-FF0000?style=flat-square&logo=youtube&logoColor=white)](https://youtube.com/@koded_the_coder)
+[![dev.to](https://img.shields.io/badge/dev.to-coder0214h-0A0A0A?style=flat-square&logo=devdotto&logoColor=white)](https://dev.to/coder0214h)
+[![Email](https://img.shields.io/badge/Email-coder0214h%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:coder0214h@gmail.com)
 
-*"Consistency beats talent. Systems beat luck."*
-
-</div>
-
----
-
-## About Me
-
-I am **Raufu Abdulrahman (Köded)** — a software engineer, systems builder, and someone obsessed with understanding how things work beneath the surface.
-
-I started coding at **9 years old**.
-
-Not because I had a grand plan, but because my mom told me to get off the couch and do something productive. Around that time, I was watching shows like *Game Shakers*, seeing kids build games people actually played. That flipped a switch for me.
-
-I realized something simple but powerful:  
-> the things I enjoy were built by real people.
-
-With my dad’s support, I enrolled in a web development course and wrote my first *Hello World*.
-
-From there, it became a pattern:
-- staying up late at 11, writing HTML and CSS
-- breaking things and figuring out why they broke
-- rebuilding systems better than before
-
-That curiosity evolved into what I do today — building real systems used in real environments.
-
----
-
-## What I Believe
-
-I don’t believe in talent as much as people think.
-
-I believe:
-- **consistency beats talent**
-- **execution beats ideas**
-- **systems beat motivation**
-
-And personally?
-
-I just want to build a life where I’m good at what I do, solve real problems, and be *alright* doing it.
-
-Everything else grows from there.
-
-
----
-
-## Projects
-
-### 🚀 Production Systems & Products
-
-| Project | Description |
-|--------|-------------|
-| **Antlers** | Real-time geospatial engine processing thousands of driver GPS pings/sec. Reduced frontend lag using Kafka ingestion, Redis geohash aggregation, and WebSocket streaming |
-| **BizPulse** | AI-powered business intelligence co-pilot transforming SMB data into actionable insights and anomaly alerts (Top 3 @ AWS Hackathon) |
-| **CampusNav** | Smart campus navigation platform with localized mapping, routing, and community-driven location intelligence |
-| **Settle** | Gasless Web3 invoicing & payment platform using ERC-4337 account abstraction for seamless UX |
-
----
-### 🧪 Experimental & Future Systems
-
-| Project                       | Description                                                                                                                    |
-| ----------------------------- | ------------------------------------------------------------------------------------------------------------------------------ |
-| **Fog of War**                | Real-time extraction royale game with fog-of-war mechanics, heatmap intelligence, and on-chain prize pools (Solana + Arbitrum) |
-| **AOS (Autonomous Agent OS)** | Enterprise control plane for AI agents — identity, governance, observability, and billing (Kubernetes for agents)              |
-
----
-
-### ⚙️ Systems, Infrastructure & Engineering Work
-
-| System                           | Description                                                                                               |
-| -------------------------------- | --------------------------------------------------------------------------------------------------------- |
-| **FraudMonit @ Skurel LLC**      | Fraud detection and transaction anomaly monitoring system with real-time ingestion pipelines and alerting |
-| **SDA Planning Engine @ Striche.AI**          | Multi-agent AI workflow system with improved orchestration (↑30–40% accuracy, ↓25% latency)               |
-| **Web3 Prototypes @ SearchLabs** | Rapid blockchain-enabled applications built in 24–72 hours for hackathons and internal tools              |
-| **Engineering Templates**        | Reusable backend and system templates reducing prototype setup time by ~60%                               |
-
----
-
-### 🧠 Developer Tools & Platforms
-
-| Project          | Description                                                                            |
-| ---------------- | -------------------------------------------------------------------------------------- |
-| **SmartMail AI** | AI-powered email assistant with summarization, classification, and workflow automation |
-| **TrustGrid**    | Privacy-first API system exposing only necessary user data (NDPR-focused architecture) |
-| **ReadFlow**     | Converts PDFs into clean, readable web experiences using AI formatting                 |
-| **koded-cli**    | Developer productivity CLI for automating workflows and tooling                        |
-
----
-
-## Achievements
-
-- 🚀 Built a startup(**SCAFLD**) that got **incubated at Nithub Startup Accelerator within 48 hours**
-- ⚡ Acquired **100+ users in 3 days** through organic distribution (LinkedIn)
-- 🏆 Consistent hackathon builder — shipping working systems in **24–72 hours**
-- 📈 Reduced backend setup time by **80%** with automation tooling (SCAFLD)
-- 🧠 Improved AI workflow performance by **30–40%** in production systems
-- 🔧 Built systems supporting **12+ real-world projects**
-
----
-
-## Tech Stack
-
-**Backend & Systems**  
-Python • Django • Django REST Framework • PostgreSQL • Redis • Celery • Node.js  • Express • FastAPI • Flask
-
-**Frontend**  
-React • React Native • TypeScript • TailwindCSS • Next js
-
-**AI & Automation**  
-LangChain • LangGraph • Multi-Agent Systems • AWS Infrastructure • Gemini AI • AI integration
-
-**DevOps & Tools**  
-Docker • Git • AWS • CLI Tools • Automation Systems  
-
-**Other**  
-Web3 • Arduino • C • Go • Rust (learning)
-
----
-
-## Highlights
-
-| Year | Achievement                                                |
-| ---- | ---------------------------------------------------------- |
-| 2026 | Building AOS, Fog of War, Janus                            |
-| 2025 | Built and shipped multiple production-grade systems        |
-| 2025 | Launched SCAFLD (backend automation CLI)                   |
-| 2025 | Startup incubated at Nithub + early traction growth        |
-| 2024 | Deep dive into full-stack engineering and systems thinking |
-| 2016 | Started coding at age 9                                    |
-
----
-
-## GitHub Stats
-
-<div align="center">
-
-![Stats](https://github-readme-stats.vercel.app/api?username=Koded0214h&show_icons=true&theme=dark&hide_border=true)
-
-![Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Koded0214h&layout=compact&theme=dark&hide_border=true)
-
-![Streak](https://streak-stats.demolab.com?user=Koded0214h&theme=dark&hide_border=true)
+```bash
+$ whoami
+> koded — software engineer building things below the abstraction layer.
+```
 
 </div>
 
 ---
 
-## Connect
+## `~/about`
 
-I’m open to:
-- building real-world systems
-- collaborating with strong engineers
-- startup and technical opportunities
+I'm **Koded** — the kind of engineer who builds things most people wouldn't attempt alone: a custom HTTP-adjacent transport protocol, a database engine from scratch, fraud systems processing millions of signals, and AI agents that orchestrate their own work.
 
-| Platform | Link |
-|----------|------|
-| Portfolio | https://koded.is-a.dev |
-| LinkedIn | https://www.linkedin.com/in/abdulrahman-raufu-07aa41335/ |
-| Twitter | https://x.com/coder0214h |
-| Email | coder0214h@gmail.com |
+I started coding at **9 years old** because my mom told me to get off the couch. I was watching kids build games on TV and it flipped a switch — *the things I enjoy were built by real people.* My dad enrolled me in a web dev course, I wrote my first `Hello World`, and it became a pattern: late nights with HTML/CSS, breaking things, figuring out why, rebuilding better.
+
+That curiosity never really stopped. I've won **7 hackathons**, taught backend engineering and system design to **100+ students** across multiple programs, and I still treat every system I touch like it has to survive production — because most of the time, it does.
+
+```
+consistency > talent
+execution   > ideas
+systems     > motivation
+```
 
 ---
 
+## `~/experience`
+
+**Cavista Technology** — Software Engineer Intern `(current)`
+Currently building production healthcare/enterprise software.
+
+**Skurel** — Software Engineer `Sep 2025 – Aug 2026`
+- Built **FraudMonit**, a real-time transaction anomaly engine processing 1M+ monthly signals across bank-facing integrations
+- Architected white-label OTP authentication in Django + FastAPI at 99.9% uptime for partner banks
+- Shipped AI fraud-scoring pipelines that cut false positives ~15%, deployed via Docker + GitHub Actions
+
+**Striche.AI** — Backend & AI Engineer `May 2025 – Oct 2025`
+- Built an autonomous **SDA Planning Engine** in Django with LangGraph + DeepAgents for enterprise agent operations
+- Implemented multi-agent workflows in LangChain for dynamic task planning and runtime execution
+- Lifted agent response accuracy ~40% via graph orchestration, cut cycle latency ~25% with Celery/Redis async tasks
+
+**Searchbox Labs** — Software Engineer `Jan 2025 – May 2025`
+- Designed a high-concurrency game backend in Go + gRPC/Protobuf for low-latency state sync
+- Engineered blockchain integration pipelines in Django + PostgreSQL to track on-chain player assets
+- Delivered production-ready distributed systems on 72-hour hackathon MVP timelines
+
+**The Bulb Africa** — Software Engineer Intern `Aug 2023 – Jan 2024`
+- Built and optimized 5+ Django backend services with cross-functional product teams
+- Coauthored API docs, resolved 20+ core bugs across 2 product engineering tracks
+
+---
+
+## `~/projects`
+
+**Production Systems**
+- **Antlers** — real-time geospatial engine handling thousands of GPS pings/sec via Kafka ingestion, Redis geohash aggregation, and WebSocket streaming. Eliminated polling entirely with Django Channels at sub-second latency under load. [→ repo](https://github.com/Koded0214h/Antlers)
+- **BizPulse** — AI business intelligence co-pilot; end-to-end AWS pipeline (Glue, Lambda, Bedrock, Forecast, Lookout) turning raw SMB sales/feedback into real-time insight. 3rd place, AWS Hackathon. [→ repo](https://github.com/Koded0214h/Biz-Pulse)
+- **EV Hacks** — Nigeria's EV intelligence layer: real-time charging-station availability, route planning, grid-reliability analytics in one geospatial interface (React + Mapbox GL JS). [→ repo](https://github.com/Koded0214h/EV-Hacks)
+- **Settle** — gasless Web3 invoicing & payments for the African gig economy, built as an alternative to fee-heavy platforms like Payoneer. [→ repo](https://github.com/Koded0214h/Settle)
+
+**Systems / Infrastructure**
+- **Koded Stack** — custom web infrastructure from scratch: `QUICK/2.0`, a UDP transport in Rust with TLS, ChaCha20-Poly1305, HPACK-lite, and BBR-lite congestion control, plus **KodedDB** — a B+ tree storage engine in Go with skip-list MemTable, WAL, a SQL parsing layer, and a TCP query server. [→ repo](https://github.com/Koded0214h/Koded-Stack)
+- **Beacon** — high-throughput shock absorber for agent operating systems; orders chaotic async telemetry into a live sub-second heartbeat while archiving history in the background. [→ repo](https://github.com/Koded0214h/Beacon)
+- **BufferQ** — ultra-low-latency in-memory queue microservice in Go for real-time systems. [→ repo](https://github.com/Koded0214h/BufferQ)
+- **Global Rate Limiter as a Service** — HA request-limiting microservice using distributed token-bucket/sliding-window algorithms to protect third-party API quotas. [→ repo](https://github.com/Koded0214h/Global-Rate-Limiter-As-A-Service)
+
+**AI & Agents**
+- **Agentic-Enterprise (AOS)** — enterprise control plane for AI agents: governance, identity, orchestration, and observability for production agent systems. [→ repo](https://github.com/Koded0214h/Agentic-Enterprise)
+- **Bench** — evaluation and benchmarking framework for agentic systems. [→ repo](https://github.com/Koded0214h/Bench)
+- **Smart Mail AI** — AI inbox assistant: organizes email, drafts smart replies, summarizes threads via natural language. [→ repo](https://github.com/Koded0214h/Smart-Mail-AI)
+- **HTTP-K.0-Browser** — experimental low-latency, game-focused browser built in Rust. [→ repo](https://github.com/Koded0214h/HTTP-K.0-Browser)
+
+**Fintech / Web3**
+- **Coffee** — decentralized tipping platform: Solidity escrow contract, Django + Redis event indexer, React/RainbowKit frontend. [→ repo](https://github.com/Koded0214h/Coffee)
+- **VoicePass** — Voice OTP delivery via automated calls, cheaper and more reliable than SMS OTP in low-infra regions. [→ repo](https://github.com/Koded0214h/voicepass_skurell)
+- **KardLink** — send/receive Cardano (ADA) over USSD using just a phone number, no internet required. [→ repo](https://github.com/Koded0214h/KardLink)
+
+<details>
+<summary><b>200+ more repos across health tech, dev tools, EdTech & experiments →</b></summary>
+
+<br>
+
+I ship a *lot* of prototypes — hackathon builds, weekend experiments, and half-finished ideas that taught me something anyway. Highlights not covered above:
+
+- **Health/Wellness:** MediPal, MedVault, AURA, Soro-surance, Isele, MamaCare, OpenTrace
+- **EdTech:** Skill-Bridge, Skill-Drop, AWAKE (backend learning curriculum), Gradify, NeuroPass
+- **Dev Tools:** koded-cli, ship-it, gRPC playground, The Builder's Website, Test-IP (in-editor API tester)
+- **Games:** Fog of War (Solana-based extraction royale), Rust & Runes
+
+Browse the full list on [github.com/Koded0214h](https://github.com/Koded0214h?tab=repositories).
+
+</details>
+
+---
+
+## `~/achievements`
+
+- 🏆 **7× Hackathon Winner** across fintech, health tech, AI, and infrastructure challenges
+- 🥇 **1st Place — Harvard Health Hackathon**: PharmChain, a blockchain drug-traceability tracker on Hyperledger Fabric, recommended to healthcare directors by judges
+- 🥇 **1st Place — AHEAD Hackathon**: MamaSafe, a pharmacogenomics platform flagging drug-gene interactions for safer pregnancy medication decisions
+- 🥈 **2nd Place — GTCO Squad Hackathon 3.0** (Nigeria's largest fintech hackathon, 200+ teams / 1,600 participants): Recivo, voice-AI skill verification + Squad escrow rails
+- 🥉 **3rd Place — AWS Hackathon**: BizPulse, AI business intelligence co-pilot via a full AWS data pipeline
+- 🎓 Selected for **Bloomberg Engineering Academy** — a competitive fellowship training engineers for global internships and top-tier SWE careers
+- 📜 Certified: Nithub HatchDev (Software Development), Bright Champs (React), Mahdumo Enterprise (AI/Data Science)
+
+---
+
+## `~/teaching`
+
+**Teenovatex Labs** — Lead Software Architect `Apr 2025 – Present`
+Steering the NGO's tech vision, running developer meetups, teaching AI masterclasses that accelerate product development.
+
+**Engineering Career Expo** — Build With Paystack Facilitator `Dec 2025 – May 2026`
+Mentored 70+ student devs in backend fundamentals & full-stack architecture (Node.js, React, Paystack API) from design to live deployment.
+
+**AWAKE 7.0, UNILAG** — Backend Tutor `Sep 2025 – Oct 2025`
+Taught backend fundamentals, API integration, and auth with FastAPI to 20+ student developers, live through deployment.
+
+---
+
+## `~/stack`
+
+```
+languages    Python · Go · TypeScript / JavaScript · SQL · C# · HTML/CSS
+backend      Django · FastAPI · Node.js · NestJS · Express · gRPC · dotnet
+frontend     React · Next.js
+data         PostgreSQL · MySQL · MongoDB · Redis · Kafka · RabbitMQ · Elasticsearch · GraphQL
+infra        Docker · Kubernetes · NGINX · AWS · GCP · Azure · Linux
+systems      Data Structures & Algorithms · Distributed Systems · Networking · Performance Optimization
+ai           LangGraph · LangChain · DeepAgents · Claude Code · MCP · Prompt Engineering · AI Agents
+```
+
+---
+
+## `~/stats`
+
 <div align="center">
 
-![footer](https://capsule-render.vercel.app/api?type=waving&color=0:0a192f,100:0d0d0d&height=140&section=footer&text=K%C3%B6ded&fontSize=32&fontColor=ffffff&fontAlignY=65&desc=Building%20systems%20that%20actually%20work.&descAlignY=85&descColor=8892b0)
+![Stats](https://github-readme-stats.vercel.app/api?username=Koded0214h&show_icons=true&theme=dark&hide_border=true&bg_color=0D1117)
+
+![Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Koded0214h&layout=compact&theme=dark&hide_border=true&bg_color=0D1117)
+
+![Streak](https://streak-stats.demolab.com?user=Koded0214h&theme=dark&hide_border=true&background=0D1117)
+
+</div>
+
+---
+
+## `~/connect`
+
+Open to: real-world systems work, strong engineering collaborators, and startup/technical opportunities.
+
+```
+portfolio   kodedlabs.com
+linkedin    linkedin.com/in/koded0214h
+github      github.com/Koded0214h
+youtube     youtube.com/@koded_the_coder
+dev.to      dev.to/coder0214h
+email       coder0214h@gmail.com
+```
+
+<div align="center">
+
+![footer](https://capsule-render.vercel.app/api?type=waving&color=0:0a192f,100:0d0d0d&height=140&section=footer&text=Koded&fontSize=32&fontColor=00FF9C&fontAlignY=65&desc=Building%20systems%20that%20actually%20work.&descAlignY=85&descColor=8892b0)
 
 </div>

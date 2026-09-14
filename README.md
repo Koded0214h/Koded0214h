@@ -12,7 +12,6 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-koded0214h-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/koded0214h/)
 [![Portfolio](https://img.shields.io/badge/Portfolio-kodedlabs.com-0d0d0d?style=flat-square&logo=vercel&logoColor=white)](https://kodedlabs.com)
-[![GitHub](https://img.shields.io/badge/GitHub-Koded0214h-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Koded0214h)
 [![YouTube](https://img.shields.io/badge/YouTube-koded__the__coder-FF0000?style=flat-square&logo=youtube&logoColor=white)](https://youtube.com/@koded_the_coder)
 [![dev.to](https://img.shields.io/badge/dev.to-coder0214h-0A0A0A?style=flat-square&logo=devdotto&logoColor=white)](https://dev.to/coder0214h)
 [![Email](https://img.shields.io/badge/Email-coder0214h%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:coder0214h@gmail.com)
@@ -28,7 +27,7 @@ $ whoami
 
 ## `~/about`
 
-I'm **Koded** — the kind of engineer who builds things most people wouldn't attempt alone: a custom HTTP-adjacent transport protocol, a database engine from scratch, fraud systems processing millions of signals, and AI agents that orchestrate their own work.
+Hi, I'm Koded — a software engineer who thinks a lot and codes just as much.
 
 I started coding at **9 years old** because my mom told me to get off the couch. I was watching kids build games on TV and it flipped a switch — *the things I enjoy were built by real people.* My dad enrolled me in a web dev course, I wrote my first `Hello World`, and it became a pattern: late nights with HTML/CSS, breaking things, figuring out why, rebuilding better.
 
@@ -171,7 +170,6 @@ Open to: real-world systems work, strong engineering collaborators, and startup/
 ```
 portfolio   kodedlabs.com
 linkedin    linkedin.com/in/koded0214h
-github      github.com/Koded0214h
 youtube     youtube.com/@koded_the_coder
 dev.to      dev.to/coder0214h
 email       coder0214h@gmail.com

@@ -29,7 +29,7 @@ $ whoami
 
 Hi, I'm Koded — a software engineer who thinks a lot and codes just as much.
 
-I started coding at **9 years old** because my mom told me to get off the couch. I was watching kids build games on TV and it flipped a switch — *the things I enjoy were built by real people.* My dad enrolled me in a web dev course, I wrote my first `Hello World`, and it became a pattern: late nights with HTML/CSS, breaking things, figuring out why, rebuilding better.
+I started coding at **[9 years old](https://rubiestech.org/started-coding-at-9-now-building-apps-meet-16-year-old-rauf-abdulrahman/)** because my mom told me to get off the couch. I was watching kids build games on TV and it flipped a switch — *the things I enjoy were built by real people.* My dad enrolled me in a web dev course, I wrote my first `Hello World`, and it became a pattern: late nights with HTML/CSS, breaking things, figuring out why, rebuilding better.
 
 That curiosity never really stopped. I've won **7 hackathons**, taught backend engineering and system design to **100+ students** across multiple programs, and I still treat every system I touch like it has to survive production — because most of the time, it does.
 

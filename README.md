@@ -159,6 +159,13 @@ ai           LangGraph · LangChain · DeepAgents · Claude Code · MCP · Promp
 
 ![Streak](https://streak-stats.demolab.com?user=Koded0214h&theme=dark&hide_border=true&background=0D1117)
 
+<a href="https://commit-history.com/Koded0214h">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://commit-history.com/embed/Koded0214h?theme=dark" />
+    <img alt="Koded0214h's commit history" src="https://commit-history.com/embed/Koded0214h" />
+  </picture>
+</a>
+
 </div>
 
 ---

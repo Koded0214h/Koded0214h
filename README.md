@@ -11,7 +11,7 @@
 <div align="center">
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-koded0214h-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/koded0214h/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-kodedlabs.com-0d0d0d?style=flat-square&logo=vercel&logoColor=white)](https://kodedlabs.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-kodedlabs.com-0d0d0d?style=flat-square&logo=vercel&logoColor=white)](https://koded.kodedlabs.com)
 [![YouTube](https://img.shields.io/badge/YouTube-koded__the__coder-FF0000?style=flat-square&logo=youtube&logoColor=white)](https://youtube.com/@koded_the_coder)
 [![dev.to](https://img.shields.io/badge/dev.to-coder0214h-0A0A0A?style=flat-square&logo=devdotto&logoColor=white)](https://dev.to/coder0214h)
 [![Email](https://img.shields.io/badge/Email-coder0214h%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:coder0214h@gmail.com)
